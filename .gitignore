@@ -1,0 +1,24 @@
+# Configuración local
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+
+# Archivos de herramientas y del sistema
+.DS_Store
+Thumbs.db
+.vs/
+*.user
+*.suo
+*.log
+
+# Dependencias y resultados de compilación
+node_modules/
+.dart_tool/
+coverage/
